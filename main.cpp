@@ -11,7 +11,7 @@ int main() {
 	for (const string& filename : filenames) {
 		ofstream file(filename);
 		if (!file.is_open()){
-			cout << "Ошибка открыти файла!" << endl;
+			cout << "Error! File was not readed." << endl;
 			continue;}
 	else{
 			int k = 0;
