@@ -11,7 +11,7 @@ int main() {
 	for (const string& filename : filenames) {
 		ofstream file(filename);
 		if (!file.is_open()){
-			cout << "Error! File was not readed." << endl;
+			cout << "Ошибка! Файл не был прочитан" << endl;
 			continue;}
 	else{
 			int k = 0;
@@ -19,7 +19,7 @@ int main() {
 				file << rand() % 10 + 1 << " ";
 				k += 1;}
 			file.close();
-			cout << "Creat file successefuly" << endl;
+			cout << "Файл создан успешно" << endl;
 		}
 	}
 	return 0;
